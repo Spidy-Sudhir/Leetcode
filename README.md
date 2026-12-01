@@ -99,6 +99,7 @@
 | [0836-rectangle-overlap](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1025-divisor-game) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1030-matrix-cells-in-distance-order) |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1872-stone-game-viii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2029-stone-game-ix) |
 | [2409-count-days-spent-together](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2409-count-days-spent-together) |
@@ -166,6 +167,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0035-search-insert-position) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -289,6 +291,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2413-smallest-even-multiple) |
 ## Two Pointers
 |  |
@@ -319,4 +322,24 @@
 |  |
 | ------- |
 | [1668-maximum-repeating-substring](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1668-maximum-repeating-substring) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
