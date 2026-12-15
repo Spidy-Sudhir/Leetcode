@@ -19,6 +19,7 @@
 | [1386-cinema-seat-allocation](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1872-stone-game-viii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1872-stone-game-viii) |
+| [1992-find-all-groups-of-farmland](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2029-stone-game-ix) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -181,6 +182,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0835-image-overlap](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0835-image-overlap) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1030-matrix-cells-in-distance-order) |
+| [1992-find-all-groups-of-farmland](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Spidy-Sudhir/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Stack
 |  |
@@ -232,6 +234,7 @@
 | [0079-word-search](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0257-binary-tree-paths) |
+| [1992-find-all-groups-of-farmland](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2096-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Spidy-Sudhir/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
@@ -314,6 +317,7 @@
 |  |
 | ------- |
 | [0488-zuma-game](https://github.com/Spidy-Sudhir/Leetcode/tree/master/0488-zuma-game) |
+| [1992-find-all-groups-of-farmland](https://github.com/Spidy-Sudhir/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Memoization
 |  |
 | ------- |
